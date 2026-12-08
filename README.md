@@ -46,7 +46,15 @@ In one quantum experiment, Alice and Bob each get a string of random-looking res
 
 [Read the full explanation and see how browser caching works](docs/plain-language-explainers.md).
 
-[See four animated ELI5 techniques for science, math, software, and language learning](docs/subject-guide-examples.md).
+### ELI5 GIF gallery
+
+| Science | Math |
+| --- | --- |
+| <img src="docs/images/sky-colors.gif" width="320" alt="Short and long paths through the atmosphere reveal why daylight looks blue and sunsets look warmer."><br>**Mechanism · Two light paths**<br>[Why sunsets look red](docs/subject-guide-examples.md#science-why-is-the-sky-blue-by-day-and-red-at-sunset) | <img src="docs/images/class-averages.gif" width="320" alt="A table compares an average of 80 across two classes with the combined student average of 90."><br>**Worked example**<br>[Why class sizes change the average](docs/subject-guide-examples.md#math-why-can-averaging-two-class-averages-give-the-wrong-result) |
+
+| Software | Language learning |
+| --- | --- |
+| <img src="docs/images/dns-lookup.gif" width="320" alt="A browser looks up an address through a DNS resolver, then requests the page from the web server."><br>**Mechanism · Request walkthrough**<br>[What DNS does](docs/subject-guide-examples.md#software-what-does-dns-do-when-i-type-a-website-name) | <img src="docs/images/tokyo-tense.gif" width="320" alt="Two five-year timelines show one period leading up to now and another that ended earlier."><br>**Matched comparison**<br>[I’ve lived vs. I lived](docs/subject-guide-examples.md#language-learning-ive-lived-or-i-lived) |
 
 ## What you can make
 
