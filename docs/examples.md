@@ -2,6 +2,8 @@
 
 A useful brief names the audience, the concept, and the thing you need to publish or teach. Add a time limit, a source, or a preferred level when it matters.
 
+For two animated explanations aimed at newcomers, see [quantum entanglement and browser caching](plain-language-explainers.md).
+
 ## One idea in two formats
 
 Both examples explain why one third is greater than one fourth when the wholes are the same size.

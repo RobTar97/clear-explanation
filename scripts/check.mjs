@@ -27,6 +27,7 @@ const docs = [
   'docs/installation.md',
   'docs/examples.md',
   'docs/artwork.md',
+  'docs/plain-language-explainers.md',
   'clear-explanation/SKILL.md',
   ...referenceNames.map((name) => `clear-explanation/references/${name}`),
 ];

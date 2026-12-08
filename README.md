@@ -28,6 +28,14 @@ For a global install, agent selection, or a local checkout, see the [installatio
 
 The picture holds the size of the whole constant so you can see what the number of pieces changes. In a lesson, you can then ask which is larger, one fifth or one sixth of the same whole, and ask the learner why. [See this example as a video and a lesson](docs/examples.md).
 
+### Try a harder idea
+
+In one quantum experiment, Alice and Bob each get a string of random-looking results. A pattern appears when they line up their records pair by pair.
+
+[![In six example trials, Alice and Bob each see a random-looking row of results. A final reveal highlights the matching results for every pair.](docs/images/entanglement.gif)](docs/plain-language-explainers.md#eli5-what-is-quantum-entanglement)
+
+[Read the full explanation and see how browser caching works](docs/plain-language-explainers.md).
+
 ## What you can make
 
 | If you’re making | The skill helps you write |
@@ -42,4 +50,4 @@ The picture holds the size of the whole constant so you can see what the number 
 - [Skill instructions](clear-explanation/SKILL.md) and [technique guide](clear-explanation/references/techniques.md)
 - [Prompts and sample outputs](docs/examples.md) and [evaluation prompts](evals/evals.json)
 - [Contributing](CONTRIBUTING.md), [changelog](CHANGELOG.md), and [MIT license](LICENSE)
- - [Artwork and generation prompts](docs/artwork.md)
+- [Artwork, prompts, and animation source](docs/artwork.md)

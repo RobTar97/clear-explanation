@@ -9,3 +9,14 @@ The illustrations were generated with the built-in Codex image generator and exp
 ## [Fraction bars](images/thirds-and-fourths.webp)
 
 > Create a clean landscape editorial illustration for a GitHub documentation example on a warm ivory paper background. Overhead view of two equal-length horizontal navy paper strips aligned at both ends on a neutral tabletop, one directly above the other. TOP strip has exactly three equal-width sections, separated by exactly two straight partition lines. BOTTOM strip has exactly four equal-width sections separated by exactly three straight partition lines. The leftmost section of each is filled coral and the remainder pale cream with navy outlines. The top coral section extends visibly farther right than the bottom one. Keep both strips straight, clearly separated, fully in frame, and identical in total length and height. Soft paper texture, crisp geometry, large margins. No text, labels, numbers, icons, hands, or other objects.
+
+## Animated diagrams
+
+The [entanglement](images/entanglement.gif) and [browser cache](images/browser-cache.gif) diagrams use a short sequence of labeled frames. Each plays once and holds the final frame. The [written examples](plain-language-explainers.md) cover the same information.
+
+To regenerate the GIFs, use Python with [Pillow](https://pillow.readthedocs.io/) 10.1 or later. This dependency is for regenerating artwork.
+
+```sh
+python -m pip install Pillow
+python scripts/render_examples.py
+```
