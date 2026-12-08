@@ -4,7 +4,7 @@ Open an issue with the prompt, the intended audience, what the agent produced, a
 
 ## Make a change
 
-1. Put general behavior in [`clear-explanation/SKILL.md`](clear-explanation/SKILL.md). Put format-specific guidance and examples in the relevant reference.
+1. Put general behavior in [`clear-explanation/SKILL.md`](clear-explanation/SKILL.md). Put format-specific guidance and examples in the relevant reference. If you change an ELI5 rule, update it in both skill files so either skill works when installed on its own.
 2. Describe when a technique helps and show how to use it. Check that examples preserve important conditions and yield the stated answer.
 3. Run the checks from the repo root with Node.js 22 or newer.
 

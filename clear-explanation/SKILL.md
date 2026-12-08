@@ -1,7 +1,7 @@
 ---
 name: clear-explanation
 description: >-
-  Explain difficult or unfamiliar ideas in plain language without losing accuracy. Use when asked to explain, teach, simplify, make beginner-friendly, debug a misconception, or turn notes into content that helps people understand or apply a concept. Create or revise educational TikTok, Reels, and Shorts scripts, storyboards, longer video explainers, blog posts, informational pages, FAQs, help docs, lessons, worksheets, slides, and training materials. Use for direct answers, worked examples, analogies, and interactive tutoring, including language-learning explanations. Choose methods for the audience, topic, and format. Skip when the task is limited to proofreading, literal translation, layout, or video editing and the explanation itself needs no work.
+  Explain difficult ideas in plain language and preserve the facts that matter. Use when someone asks for ELI5, ELI 5, "explain like I'm five", "explain like im five", or "explain like I'm 5". Also use for requests to teach, simplify, make beginner-friendly, correct a misconception, or adapt material into a video script, blog post, informational page, FAQ, lesson, worksheet, slide deck, or training resource. Covers worked examples, analogies, interactive tutoring, and language learning. Skip tasks limited to proofreading, literal translation, layout, or video editing when the explanation itself needs no work.
 license: MIT
 ---
 
@@ -22,6 +22,14 @@ Give the audience a clear answer, a way to see how it works, and enough detail f
 3. **Show how it works.** Use the smallest example that makes the important relationship visible. Name what changes, why it changes the outcome, and how the example illustrates the rule. Pick a worked example, matched comparison, causal chain, or other method from [Explanation techniques](references/techniques.md).
 4. **Finish with what the audience can use.** Give a takeaway or next action where useful. For learning materials, ask for a fresh application, prediction, or recall when it serves the goal. Give space to attempt it and provide feedback or a reveal.
 
+## ELI5 rules
+
+1. Write for a curious newcomer in a natural, respectful voice. Use the stated age or level when the reader is actually a child.
+2. Give the answer first. Use familiar words and explain any essential term where it first appears.
+3. Show how or why it works with one concrete example. Use a comparison or analogy when it makes the relevant relationship easier to see.
+4. Keep the condition or caveat that changes the meaning. If an analogy could suggest something false, say where it stops working. Check unfamiliar facts against dependable sources.
+5. Use short paragraphs and stop once the reader has the answer and the reasoning. Add a deeper layer when the request calls for it.
+
 ## 3. Deliver the requested format
 
 Read the relevant reference and deliver only the requested outputs. Combine references when a format and a subject both matter.
@@ -33,6 +41,8 @@ Read the relevant reference and deliver only the requested outputs. Combine refe
 | TikTok, Reels, Shorts, longer video, script, storyboard, or production handoff | [Video and production](references/video.md) |
 | Lesson, worksheet, slides, training, learning materials, or an interactive coaching session | [Teaching and practice](references/teaching.md) |
 | Grammar, vocabulary, pronunciation, or other language-learning material | [Language learning](references/language-learning.md) and the requested format reference |
+
+Use the [subject guide](references/subject-guide.md) when the topic makes it hard to choose an example or technique. Choose by the obstacle the reader faces, then adapt the result to the requested medium.
 
 When adapting an explanation across media, carry forward the same verified claim, decision rule, boundary, and vocabulary. Redesign the presentation per medium. Use existing format, localization, accessibility, or production guidance when it helps deliver the requested artifact.
 

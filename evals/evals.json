@@ -46,6 +46,17 @@
         "The multiple-choice question uses a fresh example, maps each answer to a targeted next step, and can distinguish sound reasoning from a correct guess.",
         "The next-day prompt asks for a fresh answer from memory and includes the correct explanation for feedback."
       ]
+    },
+    {
+      "id": 5,
+      "prompt": "ELI5: What is quantum entanglement? I heard two particles can stay linked far apart. Can they use that link to send a message?",
+      "expected_output": "A short explanation for a curious adult with one concrete measurement example, the boundary of an everyday comparison if used, and a clear answer about messaging.",
+      "files": [],
+      "expectations": [
+        "The opening gives a direct explanation in everyday language and the answer uses a concise, respectful tone.",
+        "A concrete setup distinguishes the random results seen separately from a pattern that appears when records are compared.",
+        "The answer explains why neither observer can use entanglement to send a message and avoids suggesting a physical signal, predetermined independent answers, or that every measurement setting produces identical results."
+      ]
     }
   ]
 }

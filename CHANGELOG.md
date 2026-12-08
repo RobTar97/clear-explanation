@@ -1,8 +1,10 @@
 # Changelog
 
-## Unreleased
+## 1.1.0
 
 - Added animated, plain-language examples of quantum entanglement and browser caching.
+- Added explicit ELI5 cues and rules to Clear Explanation and a separately installable `eli5` skill.
+- Added a subject guide and a quantum entanglement evaluation for short explanations.
 
 ## 1.0.0
 

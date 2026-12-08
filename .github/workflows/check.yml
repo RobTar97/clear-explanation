@@ -25,6 +25,7 @@ jobs:
           repo="$PWD"
           npx --yes skills@1.10.1 add "$repo" --list
           cd "$(mktemp -d)"
-          npx --yes skills@1.10.1 add "$repo" --skill clear-explanation --agent codex --project --copy --yes
-          cmp "$repo/clear-explanation/SKILL.md" .agents/skills/clear-explanation/SKILL.md
-          cmp "$repo/clear-explanation/LICENSE" .agents/skills/clear-explanation/LICENSE
+          npx --yes skills@1.10.1 add "$repo" --skill clear-explanation eli5 --agent codex --project --copy --yes
+          for skill in clear-explanation eli5; do
+            diff -r "$repo/$skill" ".agents/skills/$skill"
+          done

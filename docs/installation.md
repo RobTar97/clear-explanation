@@ -1,6 +1,6 @@
 # Install Clear Explanation
 
-You need Node.js with npm and at least one [supported agent](https://skills.sh/docs). `npx` runs the Skills CLI, which puts the skill where the selected agent can find it.
+You need Node.js with npm and at least one [supported agent](https://skills.sh/docs). `npx` runs the Skills CLI, which puts each selected skill where your agent can find it.
 
 ## Choose an installation scope
 
@@ -8,6 +8,13 @@ Run this from a project directory to use the skill in that project and choose yo
 
 ```sh
 npx skills add RobTar97/clear-explanation --skill clear-explanation
+```
+
+Install `eli5` on its own for short explanations, or select both skills in one command.
+
+```sh
+npx skills add RobTar97/clear-explanation --skill eli5
+npx skills add RobTar97/clear-explanation --skill clear-explanation eli5
 ```
 
 Use `--global` to make it available across your projects. To choose agents from the command line, pass `--agent` with their CLI names. This example selects Codex and Claude Code.
@@ -36,7 +43,7 @@ Add `--list` to preview the skill before installing. Use `--copy` if your system
 
 ## Use it in an agent
 
-Ask your agent to use `clear-explanation`. In Codex, you can name it as `$clear-explanation`. If you installed the skill during a session and the agent cannot find it, open a fresh session and check the same installation scope.
+Ask “ELI5: What is quantum entanglement?” or “Explain like I’m five: why does a browser show the old logo?” In Codex, select `$eli5` for a short explanation or `$clear-explanation` for a specific format, such as a script or a worksheet. If you installed a skill during a session and the agent cannot find it, open a fresh session and check the same installation scope.
 
 ```sh
 npx skills list

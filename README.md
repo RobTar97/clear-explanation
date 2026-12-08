@@ -18,6 +18,16 @@ Then try this in your agent:
 
 For a global install, agent selection, or a local checkout, see the [installation guide](docs/installation.md).
 
+### Install the short ELI5 skill
+
+Use `eli5` for a quick plain-language explanation. Both skills recognize “ELI5” and “explain like I’m five” in an ordinary prompt.
+
+```sh
+npx skills add RobTar97/clear-explanation --skill eli5
+```
+
+Try “ELI5: What is quantum entanglement?” In Codex, you can also select `$eli5` directly.
+
 ## See the difference
 
 **Original** · For unit fractions, magnitude decreases as the denominator increases.
@@ -48,6 +58,7 @@ In one quantum experiment, Alice and Bob each get a string of random-looking res
 ## Explore the project
 
 - [Skill instructions](clear-explanation/SKILL.md) and [technique guide](clear-explanation/references/techniques.md)
+- [ELI5 rules](eli5/SKILL.md) and [techniques by subject](clear-explanation/references/subject-guide.md)
 - [Prompts and sample outputs](docs/examples.md) and [evaluation prompts](evals/evals.json)
 - [Contributing](CONTRIBUTING.md), [changelog](CHANGELOG.md), and [MIT license](LICENSE)
 - [Artwork, prompts, and animation source](docs/artwork.md)
