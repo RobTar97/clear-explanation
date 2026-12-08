@@ -4,6 +4,8 @@ A useful brief names the audience, the concept, and the thing you need to publis
 
 For two animated explanations aimed at newcomers, see [quantum entanglement and browser caching](plain-language-explainers.md).
 
+For four tested ELI5 prompts and the techniques they use, see [the subject guide examples](subject-guide-examples.md).
+
 ## One idea in two formats
 
 Both examples explain why one third is greater than one fourth when the wholes are the same size.

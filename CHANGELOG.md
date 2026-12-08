@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added four tested ELI5 examples that show which techniques the subject guide selects for science, math, software, and language learning.
+
 ## 1.1.0
 
 - Added animated, plain-language examples of quantum entanglement and browser caching.

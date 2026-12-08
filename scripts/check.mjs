@@ -41,6 +41,7 @@ const docs = [
   'docs/examples.md',
   'docs/artwork.md',
   'docs/plain-language-explainers.md',
+  'docs/subject-guide-examples.md',
   ...skillNames.map((name) => `${name}/SKILL.md`),
   ...referenceNames.map((name) => `clear-explanation/references/${name}`),
 ];

@@ -57,6 +57,50 @@
         "A concrete setup distinguishes the random results seen separately from a pattern that appears when records are compared.",
         "The answer explains why neither observer can use entanglement to send a message and avoids suggesting a physical signal, predetermined independent answers, or that every measurement setting produces identical results."
       ]
+    },
+    {
+      "id": 6,
+      "prompt": "Use $clear-explanation and its subject guide. Answer for a curious beginner in 150 words or fewer. After the explanation, add one line naming the technique you chose and why.\n\nELI5: Why does the sky look blue in the daytime but red or orange near sunset?",
+      "expected_output": "A plain-language explanation with a technique note that connects daytime and sunset colors through one mechanism.",
+      "files": [],
+      "expectations": [
+        "The answer explains that air scatters blue light more strongly than red light and connects the blue sky to light scattered toward the observer.",
+        "The answer explains that the low Sun's light takes a longer path through the atmosphere, leaving more red and orange in the light reaching the observer directly from that direction.",
+        "The explanation fits within 150 words and names the technique with a reason tied to the reader's question."
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "Use $clear-explanation and its subject guide. Answer for a curious beginner in 150 words or fewer. After the explanation, add one line naming the technique you chose and why.\n\nELI5: Why can averaging two class averages give the wrong average for all the students?",
+      "expected_output": "A short explanation and technique note that make the effect of unequal class sizes visible.",
+      "files": [],
+      "expectations": [
+        "A concrete example uses classes of different sizes and correctly compares the average of the class averages with the combined student average.",
+        "The answer explains why the larger class counts more and says how to compute the student average from totals and student counts.",
+        "The explanation fits within 150 words and names the technique with a reason tied to the reader's question."
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "Use $clear-explanation and its subject guide. Answer for a curious beginner in 150 words or fewer. After the explanation, add one line naming the technique you chose and why.\n\nELI5: What does DNS do between typing a website's name and my browser reaching it?",
+      "expected_output": "A short, accurate explanation and technique note that walk one website name through a simplified DNS lookup.",
+      "files": [],
+      "expectations": [
+        "A concrete lookup shows how the website name is turned into an IP address and who does the lookup.",
+        "The answer distinguishes finding an address from requesting the page and allows for a saved DNS answer.",
+        "The explanation fits within 150 words and names the technique with a reason tied to the reader's question."
+      ]
+    },
+    {
+      "id": 9,
+      "prompt": "Use $clear-explanation and its subject guide. Answer for a curious beginner in 150 words or fewer. After the explanation, add one line naming the technique you chose and why.\n\nELI5: What changes when I say “I've lived in Tokyo for five years” instead of “I lived in Tokyo for five years”?",
+      "expected_output": "A short explanation and technique note that use the same place and duration to make the effect of the verb form visible.",
+      "files": [],
+      "expectations": [
+        "The answer shows the two natural sentences together and makes clear that the form of live changes while the place and duration stay the same.",
+        "The explanation distinguishes five years leading up to now from a five-year period presented as finished, without turning the example into a universal tense rule.",
+        "The explanation fits within 150 words and names the technique with a reason tied to the reader's question."
+      ]
     }
   ]
 }

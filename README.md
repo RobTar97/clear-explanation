@@ -46,6 +46,8 @@ In one quantum experiment, Alice and Bob each get a string of random-looking res
 
 [Read the full explanation and see how browser caching works](docs/plain-language-explainers.md).
 
+[See which ELI5 techniques the subject guide picked for science, math, software, and language learning](docs/subject-guide-examples.md).
+
 ## What you can make
 
 | If you’re making | The skill helps you write |
