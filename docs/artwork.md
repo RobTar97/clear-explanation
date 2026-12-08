@@ -12,7 +12,10 @@ The illustrations were generated with the built-in Codex image generator and exp
 
 ## Animated diagrams
 
-The [entanglement](images/entanglement.gif) and [browser cache](images/browser-cache.gif) diagrams use a short sequence of labeled frames. Each plays once and holds the final frame. The [written examples](plain-language-explainers.md) cover the same information.
+Each GIF uses a short sequence of labeled frames. It plays once and holds the final frame. The written examples cover the same information.
+
+- [Plain-language explainers](plain-language-explainers.md) · [Entanglement](images/entanglement.gif) and [browser caching](images/browser-cache.gif)
+- [Subject guide examples](subject-guide-examples.md) · [Sky colors](images/sky-colors.gif), [class averages](images/class-averages.gif), [DNS lookup](images/dns-lookup.gif), and [Tokyo verb forms](images/tokyo-tense.gif)
 
 To regenerate the GIFs, use Python with [Pillow](https://pillow.readthedocs.io/) 10.1 or later. This dependency is for regenerating artwork.
 

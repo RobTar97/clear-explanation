@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Added four tested ELI5 examples that show which techniques the subject guide selects for science, math, software, and language learning.
+- Animated each subject-guide example to show its reasoning step by step.
 
 ## 1.1.0
 

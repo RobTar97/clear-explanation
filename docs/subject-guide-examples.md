@@ -19,6 +19,8 @@ At sunset, sunlight takes a longer, slanting path through the air. More blue lig
 
 **Technique — Mechanism.** Follow sunlight along two paths to show how the same process produces both colors.
 
+![A side-by-side diagram traces a shorter daytime path and a longer sunset path. Blue light scatters in both cases. Along the longer path, more blue light scatters away, leaving warmer light from the Sun's direction.](images/sky-colors.gif)
+
 ## Math: Why can averaging two class averages give the wrong result?
 
 Averaging the two class averages gives each **class** an equal say. An average across all students gives each **student** an equal say.
@@ -34,6 +36,8 @@ Add the total points and divide by the total number of students. When the classe
 
 **Technique — Worked example.** The numbers make it easy to see why the larger class contributes more to the combined average.
 
+![A table first averages the two class averages to get 80. It then multiplies each average by its class size to get 120 and 600 total points. Dividing all 720 points by eight students gives the combined average of 90.](images/class-averages.gif)
+
 ## Software: What does DNS do when I type a website name?
 
 DNS helps your browser turn a name like `example.com` into an **IP address**, the network address it uses to connect.
@@ -41,6 +45,8 @@ DNS helps your browser turn a name like `example.com` into an **IP address**, th
 Your browser can start with an address it already has saved. If it needs a lookup, your device asks a service called a **DNS resolver**. The resolver can use a saved answer of its own or ask other DNS servers until it finds the address. Once the browser has an address, it connects and asks for the page. [Cloudflare's guide to DNS](https://www.cloudflare.com/learning/dns/what-is-dns/)
 
 **Technique — Mechanism.** Follow one request to show which part finds the address and which part fetches the page.
+
+![The browser asks a resolver to look up example.com. The resolver queries DNS servers and returns the IP address. The browser then sends a separate page request to the web server.](images/dns-lookup.gif)
 
 ## Language learning: I’ve lived or I lived?
 
@@ -50,3 +56,5 @@ Both sentences describe five years in Tokyo. The verb form tells you where those
 - “**I lived** in Tokyo for five years” presents the five-year stay as a finished period. You might say this while talking about where you lived before moving to Osaka. [British Council's guide to talking about the past](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-past)
 
 **Technique — Matched comparison.** Keep the city and the duration the same so the learner can see what changes with the verb form.
+
+![Two equal-length timelines compare the same five-year duration. The line for I've lived in Tokyo reaches Now. The line for I lived in Tokyo ends earlier.](images/tokyo-tense.gif)
