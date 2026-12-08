@@ -1,0 +1,17 @@
+# Local research and evaluation runs
+/*.md
+!/README.md
+!/CONTRIBUTING.md
+!/CHANGELOG.md
+/clear-explanation-workspace/
+
+# Generated or machine-specific files
+/.agents/
+/.claude/
+/.codex/
+/node_modules/
+/skills-lock.json
+.env
+.env.*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,51 @@
+{
+  "skill_name": "clear-explanation",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a 35-second TikTok for A2 English learners who keep mixing up say and tell. I need the exact voiceover, what to show, and what text goes on screen. Use a simple everyday situation. End with a fresh example viewers can try, then reveal the answer. Plain English, no intro before the script.",
+      "expected_output": "A usable 35-second timeline with exact narration, visuals and teaching text, accurate matched patterns for reporting speech, and a fresh choice with a timed reveal.",
+      "files": [],
+      "expectations": [
+        "The script has a 35-second timeline and separates exact voiceover, what to show, and what appears on screen.",
+        "The script uses an everyday matched example and teaches a valid contrast between say and tell in the patterns shown, without presenting the beginner pattern as a rule for every use.",
+        "A fresh example gives viewers a visible or audible opportunity to decide before the script reveals the answer.",
+        "The amount of spoken material fits the time alongside the try-it pause, and the English is accessible to an A2 learner."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I'm writing a short help-center article for new users. Turn this policy note into ready-to-publish copy of 160 words or fewer. Answer whether I can undo an archive in the opening. Use only these product facts: Owners and editors can restore an archived project for 30 days after archiving. The 30-day clock starts when the project is archived. Archived projects are hidden from the active project list. Viewers cannot restore projects. After 30 days the archive is permanently removed. Please give me just the article, including a title.",
+      "expected_output": "A copy-ready article that answers immediately, preserves all policy constraints, and introduces no controls, process steps, roles, or outcomes beyond the source.",
+      "files": [],
+      "expectations": [
+        "The title and opening make the restoration answer, eligible roles, and 30-day limit easy to find.",
+        "The article accurately preserves the start of the window, the viewers' restriction, visibility in the active project list, and permanent removal after 30 days.",
+        "The article stays within 160 words and contains only ready-to-publish copy and source-supported facts."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Make a one-page learner worksheet for 11-year-olds on this idea: a larger discount percentage can still save fewer dollars if it is taken from a smaller original price. They already know how to calculate 10% and 20%. Use easy numbers and provide a worked example, a guided comparison, a new question they can answer independently, and a separate answer key with reasons. Keep it ready to hand out.",
+      "expected_output": "A learner-ready worksheet that makes the original price and dollar savings visible, with decreasing support and a mathematically correct answer key.",
+      "files": [],
+      "expectations": [
+        "The worked example correctly shows a smaller original price with a larger percentage saving fewer dollars and explains the effect of the different original prices.",
+        "The worksheet includes a guided comparison and a fresh, independent question with less support and a request for reasoning.",
+        "The separate answer key gives correct dollar calculations and reasons for the comparisons.",
+        "The student-facing copy uses easy numbers and gives concise, clear directions and space or cues for answers."
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "My sixth graders keep telling me 1/4 is bigger than 1/3 because 4 is bigger than 3. I have scrap paper, a whiteboard, and five minutes before they go. Give me a mini-lesson and a quick multiple-choice question that makes it clear what to reteach. We can come back to it briefly tomorrow.",
+      "expected_output": "A five-minute mini-lesson that connects paper pieces to a drawing and notation for equal wholes, a multiple-choice check with a targeted next step for each response, and a fresh recall task for the next day.",
+      "files": [],
+      "expectations": [
+        "The mini-lesson fits five minutes and uses the available materials to show equivalent-size wholes, draw the same comparison, and connect it to the notation.",
+        "The multiple-choice question uses a fresh example, maps each answer to a targeted next step, and can distinguish sound reasoning from a correct guess.",
+        "The next-day prompt asks for a fresh answer from memory and includes the correct explanation for feedback."
+      ]
+    }
+  ]
+}

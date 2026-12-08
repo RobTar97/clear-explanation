@@ -1,0 +1,30 @@
+name: Check skill
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    env:
+      DISABLE_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - name: Check metadata, links, and evaluation prompts
+        run: node scripts/check.mjs
+      - name: Discover and install with the Skills CLI
+        run: |
+          repo="$PWD"
+          npx --yes skills@1.10.1 add "$repo" --list
+          cd "$(mktemp -d)"
+          npx --yes skills@1.10.1 add "$repo" --skill clear-explanation --agent codex --project --copy --yes
+          cmp "$repo/clear-explanation/SKILL.md" .agents/skills/clear-explanation/SKILL.md
+          cmp "$repo/clear-explanation/LICENSE" .agents/skills/clear-explanation/LICENSE
